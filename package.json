@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "cssnano": "^7.0.7",
+    "cssnano": "^10.1.1",
     "esbuild": "^0.28.1",
     "html-minifier-terser": "^7.2.0",
     "postcss": "^8.5.25",
